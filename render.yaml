@@ -1,0 +1,11 @@
+services:
+  - type: static
+    name: react-mini-projects
+    repo: https://github.com/sheefanaaz123/React-Mini-Projects.git
+    branch: main
+    rootDir: react-projects
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    envVars:
+      - key: NODE_ENV
+        value: production

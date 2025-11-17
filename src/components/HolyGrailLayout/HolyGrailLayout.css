@@ -1,0 +1,46 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+header,
+nav,
+main,
+.center,
+aside,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header {
+  height: 60px;
+  background: #ddd;
+}
+
+.container {
+  display: flex;
+  min-height: 0;
+}
+
+.left {
+  width: 100px;
+  background: #f4b;
+}
+
+.right {
+  width: 100px;
+  background: #9cf;
+}
+
+.center {
+  flex: 1;
+  background: #eee;
+}
+
+.footer {
+  height: 100px;
+  background: #ccc;
+}

@@ -12,6 +12,7 @@ const navItems = [
   { label: 'Tabs', path: '/tabs' },
   { label: 'Tic Tac Toe', path: '/tic-tac-toe' },
   { label: 'Traffic Lights', path: '/traffic-lights' },
+  { label: 'Routing', path: '/Routing' },
 ];
 
 const Navbar = () => {
